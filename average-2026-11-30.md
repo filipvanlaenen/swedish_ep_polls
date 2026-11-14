@@ -9,11 +9,11 @@ The table below lists the polls on which the average is based. They are the most
 | Period     | Polling firm/Commissioner(s) | V | MP | S | Fi | L | C | M | KD | SD |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | Poll Average | 6–9% <br> 1–2 | 5–8% <br> 1–2 | 24–30% <br> 5–7 | N/A <br> N/A | 3–5% <br> 0–1 | 5–8% <br> 1–2 | 21–28% <br> 5–6 | 4–7% <br> 0–2 | 15–21% <br> 3–5 |
+| N/A | Poll Average | 7–10% <br> 1–2 | 5–8% <br> 1–2 | 24–29% <br> 5–6 | N/A <br> N/A | 3–5% <br> 0–1 | 5–7% <br> 1–2 | 22–28% <br> 5–6 | 4–7% <br> 0–2 | 15–21% <br> 3–5 |
+| [28 October–8 November 2026](2026-11-08-Verian.html) | Verian <br> SVT | 8–10% <br> 2 | 7–9% <br> 1–2 | 25–28% <br> 5–6 | N/A <br> N/A | 3–5% <br> 0–1 | 5–7% <br> 1 | 22–25% <br> 5 | 5–7% <br> 1–2 | 16–18% <br> 3–4 |
+| [26 October–5 November 2026](2026-11-05-Infostat.html) | Infostat | 8–10% <br> 2 | 6–8% <br> 1–2 | 24–27% <br> 5–6 | N/A <br> N/A | 3–4% <br> 0 | 5–6% <br> 1 | 23–26% <br> 5–6 | 5–7% <br> 1–2 | 17–20% <br> 4 |
 | [13–25 October 2026](2026-10-25-Ipsos.html) | Ipsos <br> Dagens Nyheter | 6–10% <br> 1–2 | 5–8% <br> 1–2 | 24–30% <br> 5–7 | N/A <br> N/A | 3–5% <br> 0–1 | 5–8% <br> 1–2 | 21–27% <br> 5–6 | 4–7% <br> 0–1 | 17–22% <br> 4–5 |
 | [7–25 October 2026](2026-10-25-Indikator.html) | Indikator <br> Sveriges Radio | 6–9% <br> 1–2 | 6–9% <br> 1–2 | 25–29% <br> 5–6 | N/A <br> N/A | 3–5% <br> 0–1 | 5–7% <br> 1–2 | 24–29% <br> 5–6 | 4–6% <br> 0–1 | 15–18% <br> 3–4 |
-| [28 September–11 October 2026](2026-10-11-Verian.html) | Verian <br> SVT | 7–9% <br> 1–2 | 6–8% <br> 1–2 | 27–30% <br> 6–7 | N/A <br> N/A | 3–4% <br> 0–1 | 5–7% <br> 1–2 | 21–24% <br> 4–5 | 5–7% <br> 1 | 16–19% <br> 3–4 |
-| [5–11 October 2026](2026-10-11-Novus.html) | Novus <br> TV4 | 6–8% <br> 1–2 | 6–8% <br> 1–2 | 24–28% <br> 5–6 | N/A <br> N/A | 3–5% <br> 0–1 | 6–8% <br> 1–2 | 22–26% <br> 5–6 | 6–7% <br> 1–2 | 17–20% <br> 4 |
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 
 Only polls for which at least the sample size has been published are included in the table above.
@@ -41,15 +41,15 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#vänsterpartiet-(gue/ngl)">Vänsterpartiet (GUE/NGL)</a> | 0.0% | 7.7% | 6.8–8.6% |6.6–8.9% | 6.4–9.2% | 6.1–9.9% |
-| <a href="#miljöpartiet-de-gröna-(greens/efa)">Miljöpartiet de gröna (Greens/EFA)</a> | 0.0% | 6.8% | 5.7–7.7% |5.4–8.0% | 5.1–8.2% | 4.6–8.7% |
-| <a href="#sveriges-socialdemokratiska-arbetareparti-(s&d)">Sveriges socialdemokratiska arbetareparti (S&D)</a> | 0.0% | 27.1% | 25.3–29.0% |24.9–29.4% | 24.5–29.8% | 23.9–30.4% |
+| <a href="#vänsterpartiet-(gue/ngl)">Vänsterpartiet (GUE/NGL)</a> | 0.0% | 8.3% | 7.2–9.1% |6.9–9.4% | 6.6–9.6% | 6.2–10.0% |
+| <a href="#miljöpartiet-de-gröna-(greens/efa)">Miljöpartiet de gröna (Greens/EFA)</a> | 0.0% | 7.0% | 5.8–7.9% |5.4–8.2% | 5.1–8.4% | 4.6–8.8% |
+| <a href="#sveriges-socialdemokratiska-arbetareparti-(s&d)">Sveriges socialdemokratiska arbetareparti (S&D)</a> | 0.0% | 26.3% | 25.0–28.1% |24.7–28.6% | 24.4–29.1% | 23.8–30.1% |
 | <a href="#feministiskt-initiativ-(s&d)">Feministiskt initiativ (S&D)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#liberalerna-(re)">Liberalerna (RE)</a> | 0.0% | 3.9% | 3.3–4.5% |3.2–4.7% | 3.0–5.0% | 2.8–5.5% |
-| <a href="#centerpartiet-(re)">Centerpartiet (RE)</a> | 0.0% | 6.3% | 5.4–7.1% |5.1–7.3% | 4.9–7.5% | 4.5–7.9% |
-| <a href="#moderata-samlingspartiet-(epp)">Moderata samlingspartiet (EPP)</a> | 0.0% | 24.0% | 22.0–26.7% |21.6–27.3% | 21.3–27.8% | 20.7–28.6% |
-| <a href="#kristdemokraterna-(epp)">Kristdemokraterna (EPP)</a> | 0.0% | 5.6% | 4.4–6.7% |4.2–6.9% | 4.0–7.1% | 3.7–7.5% |
-| <a href="#sverigedemokraterna-(ecr)">Sverigedemokraterna (ECR)</a> | 0.0% | 17.6% | 16.0–19.5% |15.6–20.2% | 15.2–20.7% | 14.5–21.7% |
+| <a href="#liberalerna-(re)">Liberalerna (RE)</a> | 0.0% | 3.8% | 3.1–4.6% |2.9–4.8% | 2.8–5.0% | 2.6–5.5% |
+| <a href="#centerpartiet-(re)">Centerpartiet (RE)</a> | 0.0% | 5.7% | 5.0–6.5% |4.8–6.9% | 4.7–7.1% | 4.4–7.7% |
+| <a href="#moderata-samlingspartiet-(epp)">Moderata samlingspartiet (EPP)</a> | 0.0% | 24.3% | 22.7–26.7% |22.3–27.3% | 22.0–27.8% | 21.3–28.6% |
+| <a href="#kristdemokraterna-(epp)">Kristdemokraterna (EPP)</a> | 0.0% | 5.8% | 4.4–6.7% |4.2–6.9% | 4.0–7.1% | 3.7–7.4% |
+| <a href="#sverigedemokraterna-(ecr)">Sverigedemokraterna (ECR)</a> | 0.0% | 17.6% | 15.9–19.5% |15.5–20.2% | 15.2–20.7% | 14.5–21.7% |
 
 ### Liberalerna (RE)
 
@@ -59,10 +59,10 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 0.1% | 100% |  |
-| 2.5–3.5% | 23% | 99.9% |  |
-| 3.5–4.5% | 67% | 76% | Median |
-| 4.5–5.5% | 9% | 9% |  |
+| 1.5–2.5% | 0.4% | 100% |  |
+| 2.5–3.5% | 34% | 99.6% |  |
+| 3.5–4.5% | 56% | 66% | Median |
+| 4.5–5.5% | 10% | 10% |  |
 | 5.5–6.5% | 0.4% | 0.4% |  |
 | 6.5–7.5% | 0% | 0% |  |
 
@@ -96,14 +96,14 @@ Only polls for which at least the sample size has been published are included in
 | 20.5–21.5% | 0% | 100% |  |
 | 21.5–22.5% | 0% | 100% |  |
 | 22.5–23.5% | 0.2% | 100% |  |
-| 23.5–24.5% | 2% | 99.8% |  |
-| 24.5–25.5% | 11% | 97% |  |
-| 25.5–26.5% | 23% | 86% |  |
-| 26.5–27.5% | 24% | 63% | Median |
-| 27.5–28.5% | 22% | 39% |  |
-| 28.5–29.5% | 14% | 18% |  |
-| 29.5–30.5% | 3% | 4% |  |
-| 30.5–31.5% | 0.4% | 0.4% |  |
+| 23.5–24.5% | 3% | 99.8% |  |
+| 24.5–25.5% | 19% | 96% |  |
+| 25.5–26.5% | 34% | 78% | Median |
+| 26.5–27.5% | 25% | 43% |  |
+| 27.5–28.5% | 12% | 18% |  |
+| 28.5–29.5% | 4% | 6% |  |
+| 29.5–30.5% | 1.1% | 1.3% |  |
+| 30.5–31.5% | 0.2% | 0.2% |  |
 | 31.5–32.5% | 0% | 0% |  |
 
 ### Miljöpartiet de gröna (Greens/EFA)
@@ -118,10 +118,10 @@ Only polls for which at least the sample size has been published are included in
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 0.4% | 100% |  |
 | 4.5–5.5% | 6% | 99.6% |  |
-| 5.5–6.5% | 31% | 93% |  |
-| 6.5–7.5% | 47% | 63% | Median |
-| 7.5–8.5% | 14% | 15% |  |
-| 8.5–9.5% | 0.9% | 0.9% |  |
+| 5.5–6.5% | 23% | 94% |  |
+| 6.5–7.5% | 47% | 71% | Median |
+| 7.5–8.5% | 22% | 23% |  |
+| 8.5–9.5% | 1.4% | 1.4% |  |
 | 9.5–10.5% | 0% | 0% |  |
 
 ### Kristdemokraterna (EPP)
@@ -135,10 +135,10 @@ Only polls for which at least the sample size has been published are included in
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0.3% | 100% |  |
 | 3.5–4.5% | 13% | 99.7% |  |
-| 4.5–5.5% | 34% | 87% |  |
-| 5.5–6.5% | 41% | 53% | Median |
-| 6.5–7.5% | 12% | 13% |  |
-| 7.5–8.5% | 0.4% | 0.4% |  |
+| 4.5–5.5% | 30% | 87% |  |
+| 5.5–6.5% | 42% | 57% | Median |
+| 6.5–7.5% | 15% | 15% |  |
+| 7.5–8.5% | 0.2% | 0.2% |  |
 | 8.5–9.5% | 0% | 0% |  |
 
 ### Centerpartiet (RE)
@@ -151,13 +151,12 @@ Only polls for which at least the sample size has been published are included in
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0% | 100% |  |
-| 3.5–4.5% | 0.6% | 100% |  |
-| 4.5–5.5% | 15% | 99.4% |  |
-| 5.5–6.5% | 53% | 85% | Median |
-| 6.5–7.5% | 30% | 32% |  |
-| 7.5–8.5% | 2% | 2% |  |
+| 3.5–4.5% | 1.4% | 100% |  |
+| 4.5–5.5% | 40% | 98.6% |  |
+| 5.5–6.5% | 49% | 59% | Median |
+| 6.5–7.5% | 9% | 10% |  |
+| 7.5–8.5% | 0.8% | 0.8% |  |
 | 8.5–9.5% | 0% | 0% |  |
-| 9.5–10.5% | 0% | 0% |  |
 
 ### Vänsterpartiet (GUE/NGL)
 
@@ -171,11 +170,11 @@ Only polls for which at least the sample size has been published are included in
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 4% | 100% |  |
-| 6.5–7.5% | 39% | 96% |  |
-| 7.5–8.5% | 45% | 56% | Median |
-| 8.5–9.5% | 10% | 11% |  |
-| 9.5–10.5% | 1.1% | 1.2% |  |
+| 5.5–6.5% | 2% | 100% |  |
+| 6.5–7.5% | 17% | 98% |  |
+| 7.5–8.5% | 47% | 81% | Median |
+| 8.5–9.5% | 31% | 34% |  |
+| 9.5–10.5% | 3% | 3% |  |
 | 10.5–11.5% | 0.1% | 0.1% |  |
 | 11.5–12.5% | 0% | 0% |  |
 
@@ -205,13 +204,13 @@ Only polls for which at least the sample size has been published are included in
 | 16.5–17.5% | 0% | 100% |  |
 | 17.5–18.5% | 0% | 100% |  |
 | 18.5–19.5% | 0% | 100% |  |
-| 19.5–20.5% | 0.3% | 100% |  |
-| 20.5–21.5% | 4% | 99.7% |  |
-| 21.5–22.5% | 16% | 95% |  |
-| 22.5–23.5% | 21% | 80% |  |
-| 23.5–24.5% | 21% | 59% | Median |
-| 24.5–25.5% | 15% | 38% |  |
-| 25.5–26.5% | 12% | 23% |  |
+| 19.5–20.5% | 0.1% | 100% |  |
+| 20.5–21.5% | 0.9% | 99.9% |  |
+| 21.5–22.5% | 7% | 99.0% |  |
+| 22.5–23.5% | 21% | 92% |  |
+| 23.5–24.5% | 28% | 71% | Median |
+| 24.5–25.5% | 19% | 44% |  |
+| 25.5–26.5% | 13% | 24% |  |
 | 26.5–27.5% | 8% | 12% |  |
 | 27.5–28.5% | 3% | 3% |  |
 | 28.5–29.5% | 0.5% | 0.6% |  |
@@ -239,12 +238,12 @@ Only polls for which at least the sample size has been published are included in
 | 11.5–12.5% | 0% | 100% |  |
 | 12.5–13.5% | 0% | 100% |  |
 | 13.5–14.5% | 0.5% | 100% |  |
-| 14.5–15.5% | 4% | 99.5% |  |
-| 15.5–16.5% | 15% | 95% |  |
-| 16.5–17.5% | 29% | 80% |  |
-| 17.5–18.5% | 27% | 51% | Median |
-| 18.5–19.5% | 14% | 24% |  |
-| 19.5–20.5% | 6% | 9% |  |
+| 14.5–15.5% | 5% | 99.5% |  |
+| 15.5–16.5% | 18% | 95% |  |
+| 16.5–17.5% | 27% | 77% |  |
+| 17.5–18.5% | 25% | 50% | Median |
+| 18.5–19.5% | 16% | 26% |  |
+| 19.5–20.5% | 7% | 10% |  |
 | 20.5–21.5% | 2% | 3% |  |
 | 21.5–22.5% | 0.6% | 0.7% |  |
 | 22.5–23.5% | 0.1% | 0.1% |  |
@@ -261,12 +260,12 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#vänsterpartiet-(gue/ngl)">Vänsterpartiet (GUE/NGL)</a> | 0 | 2 | 1–2 |1–2 | 1–2 | 1–2 |
-| <a href="#miljöpartiet-de-gröna-(greens/efa)">Miljöpartiet de gröna (Greens/EFA)</a> | 0 | 1 | 1–2 |1–2 | 1–2 | 1–2 |
-| <a href="#sveriges-socialdemokratiska-arbetareparti-(s&d)">Sveriges socialdemokratiska arbetareparti (S&D)</a> | 0 | 6 | 5–6 |5–6 | 5–7 | 5–7 |
+| <a href="#vänsterpartiet-(gue/ngl)">Vänsterpartiet (GUE/NGL)</a> | 0 | 2 | 2 |1–2 | 1–2 | 1–2 |
+| <a href="#miljöpartiet-de-gröna-(greens/efa)">Miljöpartiet de gröna (Greens/EFA)</a> | 0 | 2 | 1–2 |1–2 | 1–2 | 1–2 |
+| <a href="#sveriges-socialdemokratiska-arbetareparti-(s&d)">Sveriges socialdemokratiska arbetareparti (S&D)</a> | 0 | 6 | 5–6 |5–6 | 5–6 | 5–7 |
 | <a href="#feministiskt-initiativ-(s&d)">Feministiskt initiativ (S&D)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#liberalerna-(re)">Liberalerna (RE)</a> | 0 | 0 | 0–1 |0–1 | 0–1 | 0–1 |
-| <a href="#centerpartiet-(re)">Centerpartiet (RE)</a> | 0 | 1 | 1–2 |1–2 | 1–2 | 1–2 |
+| <a href="#centerpartiet-(re)">Centerpartiet (RE)</a> | 0 | 1 | 1 |1 | 1–2 | 1–2 |
 | <a href="#moderata-samlingspartiet-(epp)">Moderata samlingspartiet (EPP)</a> | 0 | 5 | 5–6 |5–6 | 5–6 | 4–6 |
 | <a href="#kristdemokraterna-(epp)">Kristdemokraterna (EPP)</a> | 0 | 1 | 1 |1–2 | 0–2 | 0–2 |
 | <a href="#sverigedemokraterna-(ecr)">Sverigedemokraterna (ECR)</a> | 0 | 4 | 3–4 |3–4 | 3–5 | 3–5 |
@@ -280,8 +279,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 15% | 100% |  |
-| 2 | 85% | 85% | Median |
+| 1 | 6% | 100% |  |
+| 2 | 94% | 94% | Median |
 | 3 | 0% | 0% |  |
 
 ### Miljöpartiet de gröna (Greens/EFA)
@@ -293,8 +292,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 54% | 100% | Median |
-| 2 | 46% | 46% |  |
+| 1 | 41% | 100% |  |
+| 2 | 59% | 59% | Median |
 | 3 | 0% | 0% |  |
 
 ### Sveriges socialdemokratiska arbetareparti (S&D)
@@ -310,9 +309,9 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 14% | 100% |  |
-| 6 | 82% | 86% | Median |
-| 7 | 5% | 5% |  |
+| 5 | 18% | 100% |  |
+| 6 | 81% | 82% | Median |
+| 7 | 2% | 2% |  |
 | 8 | 0% | 0% |  |
 
 ### Feministiskt initiativ (S&D)
@@ -329,8 +328,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 59% | 100% | Last Result, Median |
-| 1 | 41% | 41% |  |
+| 0 | 61% | 100% | Last Result, Median |
+| 1 | 39% | 39% |  |
 | 2 | 0% | 0% |  |
 
 ### Centerpartiet (RE)
@@ -342,8 +341,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 78% | 100% | Median |
-| 2 | 21% | 21% |  |
+| 1 | 96% | 100% | Median |
+| 2 | 4% | 4% |  |
 | 3 | 0% | 0% |  |
 
 ### Moderata samlingspartiet (EPP)
@@ -358,9 +357,9 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 1.3% | 100% |  |
-| 5 | 73% | 98.7% | Median |
-| 6 | 25% | 25% |  |
+| 4 | 0.5% | 100% |  |
+| 5 | 70% | 99.5% | Median |
+| 6 | 29% | 29% |  |
 | 7 | 0.2% | 0.2% |  |
 | 8 | 0% | 0% |  |
 
@@ -373,8 +372,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 3% | 100% | Last Result |
-| 1 | 92% | 97% | Median |
-| 2 | 5% | 5% |  |
+| 1 | 90% | 97% | Median |
+| 2 | 7% | 7% |  |
 | 3 | 0% | 0% |  |
 
 ### Sverigedemokraterna (ECR)
@@ -388,8 +387,8 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 15% | 100% |  |
-| 4 | 81% | 85% | Median |
+| 3 | 18% | 100% |  |
+| 4 | 78% | 82% | Median |
 | 5 | 4% | 4% |  |
 | 6 | 0% | 0% |  |
 
@@ -403,11 +402,11 @@ Only polls for which at least the sample size has been published are included in
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Kristdemokraterna (EPP) – Moderata samlingspartiet (EPP) | 0 | 6 | 0% | 6–7 | 6–7 | 6–7 | 5–7 |
-| Feministiskt initiativ (S&D) – Sveriges socialdemokratiska arbetareparti (S&D) | 0 | 6 | 0% | 5–6 | 5–6 | 5–7 | 5–7 |
+| Feministiskt initiativ (S&D) – Sveriges socialdemokratiska arbetareparti (S&D) | 0 | 6 | 0% | 5–6 | 5–6 | 5–6 | 5–7 |
 | Sverigedemokraterna (ECR) | 0 | 4 | 0% | 3–4 | 3–4 | 3–5 | 3–5 |
-| Centerpartiet (RE) – Liberalerna (RE) | 0 | 2 | 0% | 1–3 | 1–3 | 1–3 | 1–3 |
-| Miljöpartiet de gröna (Greens/EFA) | 0 | 1 | 0% | 1–2 | 1–2 | 1–2 | 1–2 |
-| Vänsterpartiet (GUE/NGL) | 0 | 2 | 0% | 1–2 | 1–2 | 1–2 | 1–2 |
+| Centerpartiet (RE) – Liberalerna (RE) | 0 | 1 | 0% | 1–2 | 1–2 | 1–2 | 1–3 |
+| Miljöpartiet de gröna (Greens/EFA) | 0 | 2 | 0% | 1–2 | 1–2 | 1–2 | 1–2 |
+| Vänsterpartiet (GUE/NGL) | 0 | 2 | 0% | 2 | 1–2 | 1–2 | 1–2 |
 
 ### Kristdemokraterna (EPP) – Moderata samlingspartiet (EPP)
 
@@ -420,9 +419,9 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 2% | 100% |  |
-| 6 | 70% | 98% | Median |
-| 7 | 28% | 28% |  |
+| 5 | 1.2% | 100% |  |
+| 6 | 64% | 98.8% | Median |
+| 7 | 34% | 34% |  |
 | 8 | 0.3% | 0.3% |  |
 | 9 | 0% | 0% |  |
 
@@ -437,9 +436,9 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 14% | 100% |  |
-| 6 | 82% | 86% | Median |
-| 7 | 5% | 5% |  |
+| 5 | 18% | 100% |  |
+| 6 | 81% | 82% | Median |
+| 7 | 2% | 2% |  |
 | 8 | 0% | 0% |  |
 
 ### Sverigedemokraterna (ECR)
@@ -451,8 +450,8 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 15% | 100% |  |
-| 4 | 81% | 85% | Median |
+| 3 | 18% | 100% |  |
+| 4 | 78% | 82% | Median |
 | 5 | 4% | 4% |  |
 | 6 | 0% | 0% |  |
 
@@ -463,9 +462,9 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 47% | 100% | Median |
-| 2 | 42% | 53% |  |
-| 3 | 10% | 10% |  |
+| 1 | 58% | 100% | Median |
+| 2 | 41% | 42% |  |
+| 3 | 1.3% | 1.3% |  |
 | 4 | 0% | 0% |  |
 
 ### Miljöpartiet de gröna (Greens/EFA)
@@ -475,8 +474,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 54% | 100% | Median |
-| 2 | 46% | 46% |  |
+| 1 | 41% | 100% |  |
+| 2 | 59% | 59% | Median |
 | 3 | 0% | 0% |  |
 
 ### Vänsterpartiet (GUE/NGL)
@@ -486,8 +485,8 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 15% | 100% |  |
-| 2 | 85% | 85% | Median |
+| 1 | 6% | 100% |  |
+| 2 | 94% | 94% | Median |
 | 3 | 0% | 0% |  |
 
 

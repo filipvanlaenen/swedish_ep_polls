@@ -10,7 +10,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17.6% | 16.0–19.5% | 15.6–20.2% | 15.2–20.7% | 14.5–21.7% |
+| N/A | [Poll Average](average.html) | 17.6% | 15.9–19.5% | 15.5–20.2% | 15.2–20.7% | 14.5–21.7% |
+| [28 October–8 November 2026](2026-11-08-Verian.html) | Verian <br> SVT | 16.9% | 16.0–17.8% | 15.8–18.0% | 15.6–18.3% | 15.2–18.7% |
+| [26 October–5 November 2026](2026-11-05-Infostat.html) | Infostat | 18.2% | 17.3–19.2% | 17.1–19.4% | 16.9–19.7% | 16.5–20.1% |
 | [13–25 October 2026](2026-10-25-Ipsos.html) | Ipsos <br> Dagens Nyheter | 19.0% | 17.5–20.7% | 17.1–21.2% | 16.7–21.6% | 16.0–22.4% |
 | [7–25 October 2026](2026-10-25-Indikator.html) | Indikator <br> Sveriges Radio | 16.3% | 15.2–17.5% | 14.9–17.9% | 14.6–18.2% | 14.1–18.8% |
 | [28 September–11 October 2026](2026-10-11-Verian.html) | Verian <br> SVT | 17.2% | 16.3–18.1% | 16.1–18.4% | 15.9–18.6% | 15.5–19.0% |
@@ -159,12 +161,12 @@ The following table shows the probability mass function per percentage block of 
 | 11.5–12.5% | 0% | 100% |  |
 | 12.5–13.5% | 0% | 100% |  |
 | 13.5–14.5% | 0.5% | 100% |  |
-| 14.5–15.5% | 4% | 99.5% |  |
-| 15.5–16.5% | 15% | 95% |  |
-| 16.5–17.5% | 29% | 80% |  |
-| 17.5–18.5% | 27% | 51% | Median |
-| 18.5–19.5% | 14% | 24% |  |
-| 19.5–20.5% | 6% | 9% |  |
+| 14.5–15.5% | 5% | 99.5% |  |
+| 15.5–16.5% | 18% | 95% |  |
+| 16.5–17.5% | 27% | 77% |  |
+| 17.5–18.5% | 25% | 50% | Median |
+| 18.5–19.5% | 16% | 26% |  |
+| 19.5–20.5% | 7% | 10% |  |
 | 20.5–21.5% | 2% | 3% |  |
 | 21.5–22.5% | 0.6% | 0.7% |  |
 | 22.5–23.5% | 0.1% | 0.1% |  |
@@ -180,6 +182,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 4 | 3–4 | 3–4 | 3–5 | 3–5 |
+| [28 October–8 November 2026](2026-11-08-Verian.html) | Verian <br> SVT | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
+| [26 October–5 November 2026](2026-11-05-Infostat.html) | Infostat | 4 | 4 | 4 | 4 | 4–5 |
 | [13–25 October 2026](2026-10-25-Ipsos.html) | Ipsos <br> Dagens Nyheter | 4 | 4–5 | 4–5 | 4–5 | 3–5 |
 | [7–25 October 2026](2026-10-25-Indikator.html) | Indikator <br> Sveriges Radio | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [28 September–11 October 2026](2026-10-11-Verian.html) | Verian <br> SVT | 4 | 4 | 3–4 | 3–4 | 3–4 |
@@ -318,8 +322,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 15% | 100% |  |
-| 4 | 81% | 85% | Median |
+| 3 | 18% | 100% |  |
+| 4 | 78% | 82% | Median |
 | 5 | 4% | 4% |  |
 | 6 | 0% | 0% |  |
 
