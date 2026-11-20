@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 26.3% | 25.0–28.1% | 24.7–28.6% | 24.4–29.1% | 23.8–30.1% |
+| N/A | [Poll Average](average.html) | 26.1% | 24.6–27.9% | 24.2–28.5% | 23.8–29.0% | 23.1–30.0% |
+| [6–15 November 2026](2026-11-15-Novus.html) | Novus <br> Göteborgs-Posten and TV4 | 24.9% | 23.8–26.0% | 23.5–26.4% | 23.2–26.7% | 22.7–27.2% |
 | [28 October–8 November 2026](2026-11-08-Verian.html) | Verian <br> SVT | 26.1% | 25.1–27.1% | 24.8–27.4% | 24.5–27.7% | 24.0–28.2% |
 | [26 October–5 November 2026](2026-11-05-Infostat.html) | Infostat | 25.7% | 24.7–26.7% | 24.4–27.0% | 24.2–27.3% | 23.7–27.8% |
 | [13–25 October 2026](2026-10-25-Ipsos.html) | Ipsos <br> Dagens Nyheter | 27.0% | 25.3–28.9% | 24.8–29.4% | 24.4–29.9% | 23.5–30.8% |
@@ -168,16 +169,16 @@ The following table shows the probability mass function per percentage block of 
 | 18.5–19.5% | 0% | 100% |  |
 | 19.5–20.5% | 0% | 100% |  |
 | 20.5–21.5% | 0% | 100% |  |
-| 21.5–22.5% | 0% | 100% |  |
-| 22.5–23.5% | 0.2% | 100% |  |
-| 23.5–24.5% | 3% | 99.8% |  |
-| 24.5–25.5% | 19% | 96% |  |
-| 25.5–26.5% | 34% | 78% | Median |
-| 26.5–27.5% | 25% | 43% |  |
-| 27.5–28.5% | 12% | 18% |  |
-| 28.5–29.5% | 4% | 6% |  |
-| 29.5–30.5% | 1.1% | 1.3% |  |
-| 30.5–31.5% | 0.2% | 0.2% |  |
+| 21.5–22.5% | 0.1% | 100% |  |
+| 22.5–23.5% | 1.3% | 99.9% |  |
+| 23.5–24.5% | 8% | 98.6% |  |
+| 24.5–25.5% | 23% | 90% |  |
+| 25.5–26.5% | 32% | 67% | Median |
+| 26.5–27.5% | 21% | 35% |  |
+| 27.5–28.5% | 10% | 14% |  |
+| 28.5–29.5% | 4% | 5% |  |
+| 29.5–30.5% | 0.8% | 1.0% |  |
+| 30.5–31.5% | 0.1% | 0.2% |  |
 | 31.5–32.5% | 0% | 0% |  |
 
 
@@ -190,6 +191,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 6 | 5–6 | 5–6 | 5–6 | 5–7 |
+| [6–15 November 2026](2026-11-15-Novus.html) | Novus <br> Göteborgs-Posten and TV4 | 5 | 5–6 | 5–6 | 5–6 | 5–6 |
 | [28 October–8 November 2026](2026-11-08-Verian.html) | Verian <br> SVT | 6 | 5–6 | 5–6 | 5–6 | 5–6 |
 | [26 October–5 November 2026](2026-11-05-Infostat.html) | Infostat | 6 | 6 | 5–6 | 5–6 | 5–6 |
 | [13–25 October 2026](2026-10-25-Ipsos.html) | Ipsos <br> Dagens Nyheter | 6 | 5–6 | 5–7 | 5–7 | 5–7 |
@@ -332,9 +334,9 @@ The following table shows the probability mass function per seat for the [poll a
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 18% | 100% |  |
-| 6 | 81% | 82% | Median |
-| 7 | 2% | 2% |  |
+| 5 | 28% | 100% |  |
+| 6 | 70% | 72% | Median |
+| 7 | 1.4% | 1.4% |  |
 | 8 | 0% | 0% |  |
 
 
