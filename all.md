@@ -5,6 +5,7 @@ The table below lists all polls registered and analyzed so far.
 | Period     | Polling firm/Commissioner(s) | V | MP | S | Fi | L | C | M | KD | SD |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
+| [6–15 November 2026](2026-11-15-Novus.html) | Novus <br> Göteborgs-Posten and TV4 | 6–8% <br> 1–2 | 6–8% <br> 1–2 | 23–27% <br> 5–6 | N/A <br> N/A | 3–4% <br> 0–1 | 6–8% <br> 1–2 | 25–28% <br> 5–6 | 4–6% <br> 1 | 16–19% <br> 3–4 |
 | [28 October–8 November 2026](2026-11-08-Verian.html) | Verian <br> SVT | 8–10% <br> 2 | 7–9% <br> 1–2 | 25–28% <br> 5–6 | N/A <br> N/A | 3–5% <br> 0–1 | 5–7% <br> 1 | 22–25% <br> 5 | 5–7% <br> 1–2 | 16–18% <br> 3–4 |
 | [26 October–5 November 2026](2026-11-05-Infostat.html) | Infostat | 8–10% <br> 2 | 6–8% <br> 1–2 | 24–27% <br> 5–6 | N/A <br> N/A | 3–4% <br> 0 | 5–6% <br> 1 | 23–26% <br> 5–6 | 5–7% <br> 1–2 | 17–20% <br> 4 |
 | [13–25 October 2026](2026-10-25-Ipsos.html) | Ipsos <br> Dagens Nyheter | 6–10% <br> 1–2 | 5–8% <br> 1–2 | 24–30% <br> 5–7 | N/A <br> N/A | 3–5% <br> 0–1 | 5–8% <br> 1–2 | 21–27% <br> 5–6 | 4–7% <br> 0–1 | 17–22% <br> 4–5 |
