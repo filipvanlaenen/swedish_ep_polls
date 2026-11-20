@@ -8,7 +8,37 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/swedish_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Sat, 14 Nov 2026 14:03:49 +0100</pubDate>
+    <pubDate>Fri, 20 Nov 2026 18:33:28 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by Novus for Göteborgs-Posten and TV4, 6–15 November 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-15-Novus.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Liberalerna (RE): 0–1 seats&lt;/li&gt;&lt;li&gt;Sveriges socialdemokratiska arbetareparti (S&amp;amp;D): 5–6 seats&lt;/li&gt;&lt;li&gt;Miljöpartiet de gröna (Greens/EFA): 1–2 seats&lt;/li&gt;&lt;li&gt;Kristdemokraterna (EPP): 1 seats&lt;/li&gt;&lt;li&gt;Centerpartiet (RE): 1–2 seats&lt;/li&gt;&lt;li&gt;Vänsterpartiet (GUE/NGL): 1–2 seats&lt;/li&gt;&lt;li&gt;Moderata samlingspartiet (EPP): 5–6 seats&lt;/li&gt;&lt;li&gt;Sverigedemokraterna (ECR): 3–4 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-15-Novus-seats.png"
+        length="285123"
+        type="image/png"/>
+      <pubDate>Fri, 20 Nov 2026 18:33:28 +0100</pubDate>
+      <dc:date>2026-11-20T18:33:28.801266+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Novus for Göteborgs-Posten and TV4, 6–15 November 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-15-Novus.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-15-Novus-coalitions-seats.png"
+        length="157124"
+        type="image/png"/>
+      <pubDate>Fri, 20 Nov 2026 18:33:28 +0100</pubDate>
+      <dc:date>2026-11-20T18:33:28.801266+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Novus for Göteborgs-Posten and TV4, 6–15 November 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-15-Novus.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Liberalerna (RE): 2.9–4.4%&lt;/li&gt;&lt;li&gt;Sveriges socialdemokratiska arbetareparti (S&amp;amp;D): 23.2–26.7%&lt;/li&gt;&lt;li&gt;Miljöpartiet de gröna (Greens/EFA): 6.3–8.4%&lt;/li&gt;&lt;li&gt;Kristdemokraterna (EPP): 4.1–5.9%&lt;/li&gt;&lt;li&gt;Centerpartiet (RE): 5.7–7.7%&lt;/li&gt;&lt;li&gt;Vänsterpartiet (GUE/NGL): 6.2–8.3%&lt;/li&gt;&lt;li&gt;Moderata samlingspartiet (EPP): 24.8–28.3%&lt;/li&gt;&lt;li&gt;Sverigedemokraterna (ECR): 15.8–18.9%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-15-Novus.png"
+        length="283400"
+        type="image/png"/>
+      <pubDate>Fri, 20 Nov 2026 18:33:28 +0100</pubDate>
+      <dc:date>2026-11-20T18:33:28.801266+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Verian for SVT, 28 October–8 November 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-08-Verian.html#seats</link>
@@ -3819,6 +3849,6 @@
       <pubDate>Fri, 27 Sep 2024 16:15:04 +0200</pubDate>
       <dc:date>2024-09-27T16:15:04.412651+02:00</dc:date>
     </item>
-    <dc:date>2026-11-14T14:03:49.201763+01:00</dc:date>
+    <dc:date>2026-11-20T18:33:28.801266+01:00</dc:date>
   </channel>
 </rss>
