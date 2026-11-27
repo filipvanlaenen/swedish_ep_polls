@@ -318,7 +318,7 @@ Only polls for which at least the sample size has been published are included in
 | 4 | 0% | 100% |  |
 | 5 | 35% | 100% |  |
 | 6 | 64% | 65% | Median |
-| 7 | 1.3% | 1.3% |  |
+| 7 | 1.4% | 1.4% |  |
 | 8 | 0% | 0% |  |
 
 ### Feministiskt initiativ (S&D)
@@ -348,7 +348,7 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 3% | 100% | Last Result |
-| 1 | 80% | 97% | Median |
+| 1 | 81% | 97% | Median |
 | 2 | 17% | 17% |  |
 | 3 | 0% | 0% |  |
 
@@ -379,7 +379,7 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0.7% | 100% | Last Result |
-| 1 | 95% | 99.3% | Median |
+| 1 | 94% | 99.3% | Median |
 | 2 | 5% | 5% |  |
 | 3 | 0% | 0% |  |
 
@@ -408,7 +408,7 @@ Only polls for which at least the sample size has been published are included in
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Kristdemokraterna (EPP) – Moderata samlingspartiet (EPP) | 0 | 7 | 0% | 6–7 | 6–7 | 6–8 | 5–8 |
+| Kristdemokraterna (EPP) – Moderata samlingspartiet (EPP) | 0 | 7 | 0% | 6–7 | 6–7 | 5–8 | 5–8 |
 | Feministiskt initiativ (S&D) – Sveriges socialdemokratiska arbetareparti (S&D) | 0 | 6 | 0% | 5–6 | 5–6 | 5–6 | 5–7 |
 | Sverigedemokraterna (ECR) | 0 | 4 | 0% | 3–4 | 3–4 | 3–4 | 3–5 |
 | Centerpartiet (RE) – Liberalerna (RE) | 0 | 1 | 0% | 1–2 | 1–2 | 1–3 | 0–3 |
@@ -426,8 +426,8 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 2% | 100% |  |
-| 6 | 45% | 98% | Median |
+| 5 | 3% | 100% |  |
+| 6 | 45% | 97% | Median |
 | 7 | 50% | 53% |  |
 | 8 | 3% | 3% |  |
 | 9 | 0% | 0% |  |
@@ -445,7 +445,7 @@ Only polls for which at least the sample size has been published are included in
 | 4 | 0% | 100% |  |
 | 5 | 35% | 100% |  |
 | 6 | 64% | 65% | Median |
-| 7 | 1.3% | 1.3% |  |
+| 7 | 1.4% | 1.4% |  |
 | 8 | 0% | 0% |  |
 
 ### Sverigedemokraterna (ECR)
@@ -500,6 +500,6 @@ Only polls for which at least the sample size has been published are included in
 ## Technical Information
 
 + **Number of polls included in this average:** 7
-+ **Lowest number of simulations done in a poll included in this average:** 1,048,576
-+ **Total number of simulations done in the polls included in this average:** 13,631,488
++ **Lowest number of simulations done in a poll included in this average:** 2,097,152
++ **Total number of simulations done in the polls included in this average:** 14,680,064
 + **Error estimate:** 1.39%
