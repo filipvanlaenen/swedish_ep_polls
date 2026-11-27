@@ -8,7 +8,7 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/swedish_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Fri, 27 Nov 2026 18:27:50 +0100</pubDate>
+    <pubDate>Fri, 27 Nov 2026 21:52:03 +0100</pubDate>
     <item>
       <title>Opinion Poll by Ipsos for Dagens Nyheter, 10–23 November 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-23-Ipsos.html#seats</link>
@@ -286,8 +286,8 @@
       <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-12-NordiskOpinion-seats.png"
         length="286286"
         type="image/png"/>
-      <pubDate>Fri, 27 Nov 2026 18:27:50 +0100</pubDate>
-      <dc:date>2026-11-27T18:27:50.576442+01:00</dc:date>
+      <pubDate>Fri, 27 Nov 2026 21:52:03 +0100</pubDate>
+      <dc:date>2026-11-27T21:52:03.800264+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Nordisk Opinion, 30 September–12 October 2026 – Seat Projections for a Selection of Coalitions</title>
@@ -296,8 +296,8 @@
       <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-12-NordiskOpinion-coalitions-seats.png"
         length="166948"
         type="image/png"/>
-      <pubDate>Fri, 27 Nov 2026 18:27:50 +0100</pubDate>
-      <dc:date>2026-11-27T18:27:50.576442+01:00</dc:date>
+      <pubDate>Fri, 27 Nov 2026 21:52:03 +0100</pubDate>
+      <dc:date>2026-11-27T21:52:03.800264+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Nordisk Opinion, 30 September–12 October 2026 – Voting Intentions</title>
@@ -306,8 +306,8 @@
       <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-12-NordiskOpinion.png"
         length="301900"
         type="image/png"/>
-      <pubDate>Fri, 27 Nov 2026 18:27:50 +0100</pubDate>
-      <dc:date>2026-11-27T18:27:50.576442+01:00</dc:date>
+      <pubDate>Fri, 27 Nov 2026 21:52:03 +0100</pubDate>
+      <dc:date>2026-11-27T21:52:03.800264+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Verian for SVT, 28 September–11 October 2026 – Seat Projections for the Parties</title>
@@ -3999,6 +3999,6 @@
       <pubDate>Fri, 27 Sep 2024 16:15:04 +0200</pubDate>
       <dc:date>2024-09-27T16:15:04.412651+02:00</dc:date>
     </item>
-    <dc:date>2026-11-27T18:27:50.576442+01:00</dc:date>
+    <dc:date>2026-11-27T21:52:03.800264+01:00</dc:date>
   </channel>
 </rss>
