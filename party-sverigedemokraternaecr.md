@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17.3% | 16.1–18.8% | 15.8–19.3% | 15.5–19.8% | 14.9–20.7% |
+| N/A | [Poll Average](average.html) | 17.4% | 16.2–18.9% | 15.8–19.4% | 15.6–19.8% | 15.0–20.7% |
+| [25 November–2 December 2026](2026-12-02-Infostat.html) | Infostat | 18.0% | 16.8–19.2% | 16.5–19.6% | 16.2–19.9% | 15.7–20.5% |
 | [10–23 November 2026](2026-11-23-Ipsos.html) | Ipsos <br> Dagens Nyheter | 18.0% | 16.8–19.3% | 16.5–19.7% | 16.2–20.0% | 15.7–20.6% |
 | [4–22 November 2026](2026-11-22-Indikator.html) | Indikator <br> Sveriges Radio | 16.7% | 15.5–18.0% | 15.2–18.4% | 14.9–18.7% | 14.4–19.3% |
 | [18–20 November 2026](2026-11-20-Infostat.html) | Infostat | 17.6% | 16.2–19.1% | 15.8–19.5% | 15.5–19.8% | 14.8–20.6% |
@@ -166,14 +167,14 @@ The following table shows the probability mass function per percentage block of 
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
 | 12.5–13.5% | 0% | 100% |  |
-| 13.5–14.5% | 0.2% | 100% |  |
-| 14.5–15.5% | 3% | 99.8% |  |
-| 15.5–16.5% | 18% | 97% |  |
-| 16.5–17.5% | 38% | 79% | Median |
-| 17.5–18.5% | 27% | 41% |  |
-| 18.5–19.5% | 11% | 14% |  |
+| 13.5–14.5% | 0.1% | 100% |  |
+| 14.5–15.5% | 2% | 99.9% |  |
+| 15.5–16.5% | 17% | 98% |  |
+| 16.5–17.5% | 37% | 81% | Median |
+| 17.5–18.5% | 28% | 44% |  |
+| 18.5–19.5% | 12% | 15% |  |
 | 19.5–20.5% | 3% | 4% |  |
-| 20.5–21.5% | 0.6% | 0.7% |  |
+| 20.5–21.5% | 0.6% | 0.6% |  |
 | 21.5–22.5% | 0.1% | 0.1% |  |
 | 22.5–23.5% | 0% | 0% |  |
 
@@ -187,6 +188,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 4 | 3–4 | 3–4 | 3–4 | 3–5 |
+| [25 November–2 December 2026](2026-12-02-Infostat.html) | Infostat | 4 | 4 | 4 | 4 | 3–5 |
 | [10–23 November 2026](2026-11-23-Ipsos.html) | Ipsos <br> Dagens Nyheter | 4 | 4 | 4 | 4 | 3–5 |
 | [4–22 November 2026](2026-11-22-Indikator.html) | Indikator <br> Sveriges Radio | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [18–20 November 2026](2026-11-20-Infostat.html) | Infostat | 4 | 4 | 3–4 | 3–4 | 3–5 |
@@ -333,8 +335,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 13% | 100% |  |
-| 4 | 86% | 87% | Median |
+| 3 | 12% | 100% |  |
+| 4 | 88% | 88% | Median |
 | 5 | 1.0% | 1.0% |  |
 | 6 | 0% | 0% |  |
 
