@@ -8,7 +8,37 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/swedish_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Fri, 27 Nov 2026 21:52:03 +0100</pubDate>
+    <pubDate>Sat, 05 Dec 2026 19:10:32 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by Infostat, 25 November–2 December 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Liberalerna (RE): 0–1 seats&lt;/li&gt;&lt;li&gt;Sveriges socialdemokratiska arbetareparti (S&amp;amp;D): 5–6 seats&lt;/li&gt;&lt;li&gt;Miljöpartiet de gröna (Greens/EFA): 2 seats&lt;/li&gt;&lt;li&gt;Kristdemokraterna (EPP): 1 seats&lt;/li&gt;&lt;li&gt;Centerpartiet (RE): 0–1 seats&lt;/li&gt;&lt;li&gt;Vänsterpartiet (GUE/NGL): 2 seats&lt;/li&gt;&lt;li&gt;Moderata samlingspartiet (EPP): 5–6 seats&lt;/li&gt;&lt;li&gt;Sverigedemokraterna (ECR): 4 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat-seats.png"
+        length="231772"
+        type="image/png"/>
+      <pubDate>Sat, 05 Dec 2026 19:10:32 +0100</pubDate>
+      <dc:date>2026-12-05T19:10:32.35497+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Infostat, 25 November–2 December 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat-coalitions-seats.png"
+        length="122445"
+        type="image/png"/>
+      <pubDate>Sat, 05 Dec 2026 19:10:32 +0100</pubDate>
+      <dc:date>2026-12-05T19:10:32.35497+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Infostat, 25 November–2 December 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Liberalerna (RE): 2.5–4.2%&lt;/li&gt;&lt;li&gt;Sveriges socialdemokratiska arbetareparti (S&amp;amp;D): 24.0–28.1%&lt;/li&gt;&lt;li&gt;Miljöpartiet de gröna (Greens/EFA): 7.2–9.8%&lt;/li&gt;&lt;li&gt;Kristdemokraterna (EPP): 4.4–6.6%&lt;/li&gt;&lt;li&gt;Centerpartiet (RE): 2.8–4.6%&lt;/li&gt;&lt;li&gt;Vänsterpartiet (GUE/NGL): 7.4–10.0%&lt;/li&gt;&lt;li&gt;Moderata samlingspartiet (EPP): 23.9–28.0%&lt;/li&gt;&lt;li&gt;Sverigedemokraterna (ECR): 16.2–19.9%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat.png"
+        length="284122"
+        type="image/png"/>
+      <pubDate>Sat, 05 Dec 2026 19:10:32 +0100</pubDate>
+      <dc:date>2026-12-05T19:10:32.35497+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Ipsos for Dagens Nyheter, 10–23 November 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-11-23-Ipsos.html#seats</link>
@@ -3999,6 +4029,6 @@
       <pubDate>Fri, 27 Sep 2024 16:15:04 +0200</pubDate>
       <dc:date>2024-09-27T16:15:04.412651+02:00</dc:date>
     </item>
-    <dc:date>2026-11-27T21:52:03.800264+01:00</dc:date>
+    <dc:date>2026-12-05T19:10:32.35497+01:00</dc:date>
   </channel>
 </rss>
