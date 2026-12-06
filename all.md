@@ -5,6 +5,7 @@ The table below lists all polls registered and analyzed so far.
 | Period     | Polling firm/Commissioner(s) | V | MP | S | Fi | L | C | M | KD | SD |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
+| [25 November–2 December 2026](2026-12-02-Infostat.html) | Infostat | 7–10% <br> 2 | 7–10% <br> 2 | 24–28% <br> 5–6 | N/A <br> N/A | 2–4% <br> 0–1 | 3–5% <br> 0–1 | 24–28% <br> 5–6 | 4–7% <br> 1 | 16–20% <br> 4 |
 | [10–23 November 2026](2026-11-23-Ipsos.html) | Ipsos <br> Dagens Nyheter | 7–9% <br> 1–2 | 6–8% <br> 1–2 | 24–28% <br> 5–6 | N/A <br> N/A | 2–4% <br> 0 | 5–7% <br> 1–2 | 23–27% <br> 5–6 | 4–6% <br> 1 | 16–20% <br> 4 |
 | [4–22 November 2026](2026-11-22-Indikator.html) | Indikator <br> Sveriges Radio | 7–10% <br> 2 | 7–9% <br> 1–2 | 23–28% <br> 5–6 | N/A <br> N/A | 3–5% <br> 0–1 | 4–6% <br> 0–1 | 23–28% <br> 5–6 | 5–7% <br> 1–2 | 15–19% <br> 3–4 |
 | [18–20 November 2026](2026-11-20-Infostat.html) | Infostat | 6–9% <br> 1–2 | 6–9% <br> 1–2 | 23–28% <br> 5–6 | N/A <br> N/A | 3–5% <br> 0–1 | 3–6% <br> 0–1 | 25–31% <br> 5–7 | 4–7% <br> 1–2 | 15–20% <br> 3–4 |
