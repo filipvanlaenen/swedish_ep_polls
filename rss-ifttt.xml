@@ -6,6 +6,30 @@
     <description>All Registered Polls for the European Parliament</description>
     <pubDate>Fri, 27 Nov 2026 21:33:06 +0100</pubDate>
     <item>
+      <title>Opinion Poll by Novus for Göteborgs-Posten and TV4, 1–6 December 2026 – Seating Plan Projection</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus.html#seating-plan</link>
+      <description><![CDATA[Seating plan projection for the European Parliament<br/>11 seats needed for a majority<br/>Opinion poll by Novus for Göteborgs-Posten and TV4, 1–6 December 2026<br/>Details on https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus.html<br/><img src="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus-seating-plan.png"/>]]></description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus-seating-plan.png" length="306363" type="image/png"/>
+      <pubDate>Wed, 9 Dec 2026 18:19:42 +0100</pubDate>
+      <dc:date>2026-12-09T18:19:42.205952999+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Novus for Göteborgs-Posten and TV4, 1–6 December 2026 – Seat Projections</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus.html#seats</link>
+      <description><![CDATA[Seat projections for the European Parliament<br/>11 seats needed for a majority<br/>Opinion poll by Novus for Göteborgs-Posten and TV4, 1–6 December 2026<br/>Details on https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus.html<br/><img src="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus-seats.png"/>]]></description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus-seats.png" length="260005" type="image/png"/>
+      <pubDate>Wed, 9 Dec 2026 18:19:42 +0100</pubDate>
+      <dc:date>2026-12-09T18:19:42.205952999+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Novus for Göteborgs-Posten and TV4, 1–6 December 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus.html</link>
+      <description><![CDATA[Voting intentions for the European Parliament<br/>Opinion poll by Novus for Göteborgs-Posten and TV4, 1–6 December 2026<br/>Details on https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus.html<br/><img src="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus.png"/>]]></description>
+      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-06-Novus.png" length="285649" type="image/png"/>
+      <pubDate>Wed, 9 Dec 2026 18:19:42 +0100</pubDate>
+      <dc:date>2026-12-09T18:19:42.205952999+01:00</dc:date>
+    </item>
+    <item>
       <title>Opinion Poll by Infostat, 25 November–2 December 2026 – Seating Plan Projection</title>
       <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat.html#seating-plan</link>
       <description><![CDATA[Seating plan projection for the European Parliament<br/>11 seats needed for a majority<br/>Opinion poll by Infostat, 25 November–2 December 2026<br/>Details on https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat.html<br/><img src="https://filipvanlaenen.github.io/swedish_ep_polls/2026-12-02-Infostat-seating-plan.png"/>]]></description>
@@ -220,30 +244,6 @@
       <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Ipsos.png" length="294713" type="image/png"/>
       <pubDate>Wed, 4 Nov 2026 19:49:29 +0100</pubDate>
       <dc:date>2026-11-04T19:49:29.843432589+01:00</dc:date>
-    </item>
-    <item>
-      <title>Opinion Poll by Indikator for Sveriges Radio, 7–25 October 2026 – Seating Plan Projection</title>
-      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator.html#seating-plan</link>
-      <description><![CDATA[Seating plan projection for the European Parliament<br/>11 seats needed for a majority<br/>Opinion poll by Indikator for Sveriges Radio, 7–25 October 2026<br/>Details on https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator.html<br/><img src="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator-seating-plan.png"/>]]></description>
-      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator-seating-plan.png" length="310099" type="image/png"/>
-      <pubDate>Thu, 5 Nov 2026 21:17:13 +0100</pubDate>
-      <dc:date>2026-11-05T21:17:13.086909373+01:00</dc:date>
-    </item>
-    <item>
-      <title>Opinion Poll by Indikator for Sveriges Radio, 7–25 October 2026 – Seat Projections</title>
-      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator.html#seats</link>
-      <description><![CDATA[Seat projections for the European Parliament<br/>11 seats needed for a majority<br/>Opinion poll by Indikator for Sveriges Radio, 7–25 October 2026<br/>Details on https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator.html<br/><img src="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator-seats.png"/>]]></description>
-      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator-seats.png" length="317038" type="image/png"/>
-      <pubDate>Thu, 5 Nov 2026 21:17:13 +0100</pubDate>
-      <dc:date>2026-11-05T21:17:13.086909373+01:00</dc:date>
-    </item>
-    <item>
-      <title>Opinion Poll by Indikator for Sveriges Radio, 7–25 October 2026 – Voting Intentions</title>
-      <link>https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator.html</link>
-      <description><![CDATA[Voting intentions for the European Parliament<br/>Opinion poll by Indikator for Sveriges Radio, 7–25 October 2026<br/>Details on https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator.html<br/><img src="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator.png"/>]]></description>
-      <enclosure url="https://filipvanlaenen.github.io/swedish_ep_polls/2026-10-25-Indikator.png" length="286082" type="image/png"/>
-      <pubDate>Thu, 5 Nov 2026 21:17:13 +0100</pubDate>
-      <dc:date>2026-11-05T21:17:13.086909373+01:00</dc:date>
     </item>
   </channel>
 </rss>
