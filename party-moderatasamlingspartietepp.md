@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 25.2% | 22.3–26.9% | 21.3–27.4% | 20.6–27.7% | 19.5–28.4% |
+| N/A | [Poll Average](average.html) | 25.1% | 22.3–26.7% | 21.3–27.1% | 20.6–27.5% | 19.5–28.2% |
+| [1–6 December 2026](2026-12-06-Novus.html) | Novus <br> Göteborgs-Posten and TV4 | 25.8% | 24.6–27.0% | 24.3–27.4% | 24.0–27.7% | 23.5–28.3% |
 | [25 November–2 December 2026](2026-12-02-Infostat.html) | Infostat | 25.9% | 24.6–27.3% | 24.2–27.7% | 23.9–28.0% | 23.3–28.7% |
 | [10–23 November 2026](2026-11-23-Ipsos.html) | Ipsos <br> Dagens Nyheter | 25.0% | 23.6–26.4% | 23.3–26.8% | 22.9–27.2% | 22.3–27.9% |
 | [4–22 November 2026](2026-11-22-Indikator.html) | Indikator <br> Sveriges Radio | 25.3% | 23.9–26.8% | 23.5–27.2% | 23.2–27.6% | 22.5–28.3% |
@@ -177,12 +178,12 @@ The following table shows the probability mass function per percentage block of 
 | 20.5–21.5% | 4% | 98% |  |
 | 21.5–22.5% | 7% | 94% |  |
 | 22.5–23.5% | 11% | 88% |  |
-| 23.5–24.5% | 14% | 76% |  |
-| 24.5–25.5% | 21% | 62% | Median |
-| 25.5–26.5% | 24% | 41% |  |
-| 26.5–27.5% | 13% | 17% |  |
-| 27.5–28.5% | 3% | 4% |  |
-| 28.5–29.5% | 0.3% | 0.4% |  |
+| 23.5–24.5% | 15% | 76% |  |
+| 24.5–25.5% | 23% | 61% | Median |
+| 25.5–26.5% | 25% | 38% |  |
+| 26.5–27.5% | 11% | 13% |  |
+| 27.5–28.5% | 2% | 2% |  |
+| 28.5–29.5% | 0.2% | 0.2% |  |
 | 29.5–30.5% | 0% | 0% |  |
 
 
@@ -195,6 +196,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 5 | 5–6 | 5–6 | 4–6 | 4–6 |
+| [1–6 December 2026](2026-12-06-Novus.html) | Novus <br> Göteborgs-Posten and TV4 | 6 | 5–6 | 5–6 | 5–6 | 5–6 |
 | [25 November–2 December 2026](2026-12-02-Infostat.html) | Infostat | 6 | 5–6 | 5–6 | 5–6 | 5–6 |
 | [10–23 November 2026](2026-11-23-Ipsos.html) | Ipsos <br> Dagens Nyheter | 5 | 5–6 | 5–6 | 5–6 | 5–6 |
 | [4–22 November 2026](2026-11-22-Indikator.html) | Indikator <br> Sveriges Radio | 5 | 5–6 | 5–6 | 5–6 | 5–6 |
@@ -344,8 +346,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 3% | 100% |  |
-| 5 | 48% | 97% | Median |
-| 6 | 48% | 49% |  |
+| 5 | 49% | 97% | Median |
+| 6 | 48% | 48% |  |
 | 7 | 0.1% | 0.1% |  |
 | 8 | 0% | 0% |  |
 
